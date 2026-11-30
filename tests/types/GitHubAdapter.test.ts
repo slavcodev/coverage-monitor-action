@@ -1,3 +1,4 @@
+import {describe, expect, it} from 'vitest';
 import Configuration from '../../src/types/Configuration';
 import GitHub from '../../src/types/github/GitHub';
 import GitHubAdapter from '../../src/types/github/GitHubAdapter';

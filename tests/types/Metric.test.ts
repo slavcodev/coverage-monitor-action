@@ -1,3 +1,4 @@
+import {describe, expect, it} from 'vitest';
 import Bips from '../../src/types/Bips';
 import Integer from '../../src/types/Integer';
 import Metric from '../../src/types/Metric';

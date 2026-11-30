@@ -10,7 +10,7 @@
     "format-check": "prettier --check '**/*.ts'",
     "lint": "eslint '{src,tests}/**/*.ts' && echo \"All done\"",
     "package": "ncc build --source-map --license licenses.txt",
-    "test": "jest",
+    "test": "vitest run",
     "all": "npm run format && npm run lint && npm test && npm run build && npm run package",
     "release-v1": "bash build/update-v1.sh"
   },
@@ -35,7 +35,6 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/jest": "^30.0.0",
     "@types/node": "^24.19.2",
     "@types/xml2js": "^0.4.14",
     "@typescript-eslint/eslint-plugin": "^8.72.1",
@@ -46,11 +45,11 @@
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-jest": "^29.17.0",
     "eslint-plugin-prettier": "^5.5.7",
-    "jest": "^30.5.2",
     "prettier": "^3.9.10",
-    "ts-jest": "^29.4.15",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.72.1"
+    "typescript-eslint": "^8.72.1",
+    "vitest": "4.1.12",
+    "@vitest/coverage-istanbul": "4.1.12"
   },
   "overrides": {
     "eslint-plugin-import": {

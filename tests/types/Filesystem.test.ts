@@ -1,3 +1,4 @@
+import {describe, expect, it} from 'vitest';
 import CoverageSummary from '../../src/types/CoverageSummary';
 import FileSystem from '../../src/types/FileSystem';
 import Format from '../../src/types/Format';

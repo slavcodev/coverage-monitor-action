@@ -1,3 +1,4 @@
+import {describe, expect, it} from 'vitest';
 import Bips from '../../src/types/Bips';
 import CoverageSummary from '../../src/types/CoverageSummary';
 import Integer from '../../src/types/Integer';

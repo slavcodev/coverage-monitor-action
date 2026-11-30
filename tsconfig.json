@@ -18,7 +18,7 @@
     // Implies 'allowSyntheticDefaultImports'.
     "esModuleInterop": true,
     // Global type packages to include (TypeScript 6+ no longer loads all @types/* automatically).
-    "types": ["node", "jest"]
+    "types": ["node", "vitest/globals"]
   },
   "exclude": [
     "node_modules",

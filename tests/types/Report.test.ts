@@ -1,3 +1,4 @@
+import {describe, expect, it} from 'vitest';
 import Metric from '../../src/types/Metric';
 import MetricLevel from '../../src/types/MetricLevel';
 import MetricType from '../../src/types/MetricType';
